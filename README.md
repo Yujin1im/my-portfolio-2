@@ -63,10 +63,14 @@
    | 잘못된 등록 요청 | 빈 제목의 프로젝트 등록 | 오류 발생 및 기존 목록 유지 | 예외 발생 및 기존 항목 3개 유지 확인 |
    | 확장성 | 새로운 프로젝트 객체 추가 | HTML 수정 없이 4개 표시 | 새로운 항목 추가 및 4개 표시 확인 |
    <img width="1412" height="970" alt="image" src="https://github.com/user-attachments/assets/1024bfe1-a733-4366-a512-d3a07f296958" />
+   
    <img width="1398" height="992" alt="image" src="https://github.com/user-attachments/assets/5a78559a-162c-418c-8844-f1eb8b233854" />
+   
    <img width="1376" height="534" alt="image" src="https://github.com/user-attachments/assets/52a0027d-ee91-48ea-98a7-082e93813e97" />
+   
    [빈 제목 등록 테스트]
    <img width="2858" height="1556" alt="image" src="https://github.com/user-attachments/assets/2040547e-448d-4bdd-ab78-d843399b5ab8" />
+   
    [새로운 항목 추가 테스트]
    <img width="2850" height="1494" alt="image" src="https://github.com/user-attachments/assets/4f382b02-bb0c-411f-a45a-40a8d495c06f" />
    
