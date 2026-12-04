@@ -61,6 +61,40 @@
                 margin: 5px 10px;
             }
         }
+        .controls {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        .controls input,
+        .controls select,
+        .controls button {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .controls button {
+            background-color: #34495e;
+            color: white;
+            cursor: pointer;
+        }
+        .controls button:hover {
+            background-color: #243447;
+        }
+        .item-card {
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+        }
+        .item-category {
+            color: #607d8b;
+            font-size: 14px;
+        }
+        #result-count {
+            color: #666;
+            font-size: 14px;
+        }
     </style>
 </head>
 <body>
@@ -72,8 +106,7 @@
     <nav>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
+        <a href="#activities">Experience&Projects</a>
         <a href="#contact">Contact</a>
     </nav>
     <main>
@@ -102,34 +135,19 @@
                 <li>Git & GitHub</li>
             </ul>
         </section>
-        <section id="experience">
-            <h2>Experience</h2>
-            <h3>Science Teaching Assistant</h3>
-            <p>Approximately 2 years</p>
-            <p>
-                Worked as a teaching assistant for high school Physics and Integrated Science.
-            </p>
-            <p>
-                This experience helped me develop communication, problem-solving, and organizational skills.
-            </p>
-        </section>
-        <section id="projects">
-            <h2>Projects</h2>
-            <h3>1. Team Game Development Project</h3>
-            <p>
-                Collaborated with team members to develop
-                a soccer game as part of a university course
-                during my first semester.
-            </p>
-            <p>
-                Used GitHub to share code, manage changes,
-                and collaborate throughout the project.
-            </p>
-            <h3>2. Personal Portfolio Website</h3>
-            <p>
-                Created a personal portfolio website
-                using HTML and CSS, and published it through GitHub Pages.
-            </p>
+        <section id="activities">
+            <h2>Experience & Projects</h2>
+            <div class="controls">
+                <input type="text" id="search" placeholder="Search activities...">
+                <select id="category">
+                    <option value="All">All</option>
+                    <option value="Experience">Experience</option>
+                    <option value="Projects">Projects</option>
+                </select>
+                <button id="reset">Reset</button>
+            </div>
+            <p id="result-count"></p>
+            <div id="item-list"></div>
         </section>
         <section id="contact">
             <h2>Contact</h2>
@@ -150,5 +168,6 @@
     <footer>
         <p>© 2026 Yujin. All rights reserved.</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
